@@ -234,6 +234,7 @@ body{padding-bottom:76px}
 {
 const v=document.getElementById('hv'),b=document.getElementById('son'),t=document.getElementById('sont');
 const on='Matikan suara',off='Nyalakan suara';
+document.querySelectorAll('a.idioma,a.idioma-movil').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('fv-idioma',a.getAttribute('href').startsWith('id')?'id':'es')}catch(e){}}));
 b.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}b.setAttribute('aria-pressed',String(!v.muted));t.textContent=v.muted?off:on;});
 }
 </script>
