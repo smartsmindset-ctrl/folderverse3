@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FolderVerse 4: videos de santos</title>
-<meta name="claude:search" content="Página de venta de FolderVerse 4, un programa para Mac y Windows que hace videos verticales animados de santos y de la fe. Muestra videos de ejemplo, cómo funciona, los cinco planes con su precio, los costos aparte y preguntas frecuentes. Fondo rojo carmesí con escenas a todo color.">
-<meta name="description" content="Programa para Mac y Windows que hace videos verticales animados de santos y de la fe. Pruébelo gratis. Un solo pago desde $29.">
+<meta name="claude:search" content="Página de venta de FolderVerse 4, un programa para Mac y Windows que hace videos verticales animados de santos y de la fe. Fondo oscuro con dorado, estilo de iglesia de noche. Muestra videos de ejemplo, cómo funciona, los cinco planes con su precio y preguntas frecuentes.">
+<meta name="description" content="Programa para Mac y Windows que hace videos verticales animados de santos y de la fe. Un solo pago desde $29.">
 <meta property="og:title" content="FolderVerse 4: haga videos animados de santos">
-<meta property="og:description" content="Escriba el santo y el programa arma el video. Pruébelo gratis en su Mac o Windows.">
+<meta property="og:description" content="Escriba el santo y el programa arma el video, en su Mac o Windows.">
 <meta property="og:image" content="https://folder-verse.com/media/compartir.jpg">
 <meta property="og:url" content="https://folder-verse.com/">
 <meta property="og:type" content="website">
@@ -16,34 +16,42 @@
 <style>
 @font-face{font-family:Caprasimo;src:url(letra/caprasimo.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Figtree;src:url(letra/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{color-scheme:light dark;--rojo:#9e1430;--sol:#ffd23f;--bg:light-dark(#fff,#1d0a10);--ink:light-dark(#2a0d15,#fff1ec);--suave:light-dark(#6b4650,#dcb9bd);--mar:light-dark(#0b6f78,#0b4d54);--raya:light-dark(#ecd9d8,#4b222c);--fuerte:light-dark(#9e1430,#ffd23f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;
+--noche:#0b0920;--noche2:#140f33;--panel:#1b1548;--borde:#2e2860;
+--oro:#f2c46b;--oro2:#ffe3a1;--crema:#f5efe4;--suave:#b9b2d9;--wa:#25d366}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--noche);color:var(--crema);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 img,video{display:block;max-width:100%;height:auto}a{color:inherit}
-h1,h2{font:400 clamp(32px,5vw,50px)/1.06 Caprasimo,Georgia,serif;margin:0;text-wrap:balance}h3{font-size:20px;line-height:1.25;margin:0 0 6px}p{margin:0;max-width:62ch}
+h1,h2{font:400 clamp(32px,5vw,50px)/1.08 Caprasimo,Georgia,serif;margin:0;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}p{margin:0;max-width:62ch}
 .band{padding:clamp(44px,6vw,84px) max(5vw,18px)}.in{max-width:1200px;margin:auto}
-.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border-radius:12px;background:var(--sol);color:#2a0d15;font-weight:800;text-decoration:none;text-align:center}
-.b:hover{filter:brightness(1.07)}:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:12px;background:var(--oro);color:#2a1c05;font-weight:800;text-decoration:none;text-align:center}
+.b:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.wa{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 2px var(--oro);flex:none}
+.wa:hover{background:#ffffff14}.wa svg{width:26px;height:26px;fill:var(--wa)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.alto{background:var(--rojo);color:#fff;overflow:hidden}
-nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px max(5vw,18px)}nav b{display:flex;align-items:center;gap:10px;font-size:19px;margin-right:auto}nav img{width:42px;border-radius:10px}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
-.frase{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 48px;align-items:end;padding:22px max(5vw,18px) 30px}
-.frase p{font-size:19px}.bot{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.bot .c{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
-.tira{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:0 12px;align-items:end;margin-bottom:-4%}
-.tira img{width:100%;border-radius:14px}.tira img:nth-child(even){transform:translateY(-22px)}
-@media(max-width:760px){.frase{grid-template-columns:minmax(0,1fr);padding-top:10px}nav a{display:none}nav a:last-child{display:inline-flex}.tira{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:-7%;padding-top:14px}.tira img:nth-child(n+4){display:none}.tira img:nth-child(even){transform:translateY(-14px)}}
+.alto{position:relative;overflow:hidden;background:
+  radial-gradient(900px 480px at 50% -8%, #3a2d6b55, transparent 70%),
+  radial-gradient(600px 300px at 50% -2%, var(--oro) -40%, transparent 60%) , var(--noche)}
+nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px max(5vw,18px);position:relative;z-index:2}
+nav b{display:flex;align-items:center;gap:10px;font-size:19px;margin-right:auto}nav img{width:42px;border-radius:10px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;color:var(--suave)}nav a:hover{color:var(--crema)}
+.frase{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 48px;align-items:end;padding:22px max(5vw,18px) 30px;position:relative;z-index:2}
+.frase p{font-size:19px;color:#e9e3f4}.bot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:18px}
+.tira{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:0 12px;align-items:end;margin-bottom:-4%;position:relative;z-index:2}
+.tira img{width:100%;border-radius:14px;box-shadow:0 14px 34px #0008}.tira img:nth-child(even){transform:translateY(-22px)}
+@media(max-width:760px){.frase{grid-template-columns:minmax(0,1fr);padding-top:10px}nav a{display:none}.tira{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:-7%;padding-top:14px}.tira img:nth-child(n+4){display:none}.tira img:nth-child(even){transform:translateY(-14px)}}
 </style>
 <header class="alto">
 <nav><b><img src="media/logo.png" alt="" width="42" height="42">FolderVerse 4</b><a href="#videos">Videos</a><a href="#como">Cómo funciona</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas</a></nav>
 <div class="frase"><h1>Haga videos animados de los santos en su propia computadora</h1>
 <div><p>Escriba el nombre del santo. FolderVerse 4 dibuja las escenas, pone la voz, las letras, la música y los efectos, y le entrega el video listo para TikTok, Reels y Shorts.</p>
-<div class="bot"><a class="b prueba" href="https://wa.me/50763105268?text=Hola%2C%20quiero%20probar%20gratis%20FolderVerse%204">Probar gratis</a><a class="b c" href="#planes">Ver los planes</a></div></div></div>
+<div class="bot"><a class="b" href="#planes">Ver los planes</a><a class="wa" href="https://wa.me/50763105268?text=Hola%2C%20tengo%20una%20duda%20sobre%20FolderVerse%204" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.521 5.26l-.999 3.648 3.967-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a></div></div></div>
 <div class="tira" id="tira">
 <img src="media/santa-rosa.jpg" width="600" height="1067" alt="Escena animada de Santa Rosa de Lima entre arcos de flores">
 <img src="media/portobelo.jpg" width="600" height="1067" alt="Escena animada del Cristo Negro de Portobelo con túnica morada">
@@ -55,10 +63,10 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px max
 
 <style>
 .cab{display:grid;gap:10px;margin-bottom:28px}.cab p{color:var(--suave)}
-.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.vids video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000}.vids figure{margin:0}.vids figcaption{font-weight:800;margin-top:10px;line-height:1.3}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.vids video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;box-shadow:0 14px 34px #0008}.vids figure{margin:0}.vids figcaption{font-weight:800;margin-top:10px;line-height:1.3}
 @media(max-width:860px){.vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
 </style>
-<section class="band" id="videos"><div class="in"><div class="cab"><h2>Véalos como salen del programa</h2><p>Estos cuatro videos los hizo FolderVerse 4. Pulse para verlos con sonido. Algunos llevan la voz gratis de prueba; con su cuenta de ElevenLabs la voz suena profesional.</p></div>
+<section class="band" id="videos" style="background:var(--noche2)"><div class="in"><div class="cab"><h2>Véalos como salen del programa</h2><p>Estos cuatro videos los hizo FolderVerse 4, sin editar. Pulse para verlos con sonido.</p></div>
 <div class="vids" id="vids">
 <figure><video controls playsinline preload="none" poster="media/america-latina.jpg" src="media/america-latina.mp4"></video><figcaption>América Latina, tierra de santos</figcaption></figure>
 <figure><video controls playsinline preload="none" poster="media/cristo-negro.jpg" src="media/cristo-negro.mp4"></video><figcaption>El Cristo Negro de Portobelo</figcaption></figure>
@@ -67,10 +75,10 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px max
 </div></div></section>
 
 <style>
-.mar{background:var(--mar);color:#fff}.pasos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}.pasos img{border-radius:14px;width:100%}.pasos .t{display:grid;gap:22px;align-content:start}.pasos h2{margin-bottom:4px}
+.pasos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}.pasos img{border-radius:14px;width:100%;box-shadow:0 14px 34px #0008}.pasos .t{display:grid;gap:22px;align-content:start}.pasos h2{margin-bottom:4px}.pasos h3{color:var(--oro2)}
 @media(max-width:760px){.pasos{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band mar" id="como"><div class="in pasos">
+<section class="band" id="como"><div class="in pasos">
 <div class="t"><h2>Del nombre del santo al video</h2>
 <div><h3>Busque el santo o el tema</h3><p>Escriba un nombre o un país. Con «Panamá» salen Santa María la Antigua, Anita Moreno y el Cristo Negro de Portobelo.</p></div>
 <div><h3>Use un guion listo o traiga el suyo</h3><p>Hay 147 guiones ya escritos, cada uno con su fuente para que usted la compruebe. También puede pedir un guion gratis en ChatGPT y pegarlo.</p></div>
@@ -79,67 +87,63 @@ nav{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding:14px max
 </div></section>
 
 <style>
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:0 0 40px;padding:0}.nums div{border-top:4px solid var(--fuerte);padding-top:12px}.nums dt{font:400 clamp(34px,5vw,58px)/1 Caprasimo,Georgia,serif;color:var(--fuerte)}.nums dd{margin:8px 0 0}
-.fila{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.fila img{border-radius:12px;width:100%}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:0 0 40px;padding:0}.nums div{border-top:4px solid var(--oro);padding-top:12px}.nums dt{font:400 clamp(34px,5vw,58px)/1 Caprasimo,Georgia,serif;color:var(--oro)}.nums dd{margin:8px 0 0;color:var(--suave)}
+.fila{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.fila img{border-radius:12px;width:100%;box-shadow:0 10px 24px #0007}
 @media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.fila{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 </style>
-<section class="band"><div class="in"><div class="cab"><h2>Los santos de nuestra tierra también están</h2><p>San Óscar Romero, San José Gregorio Hernández, San Martín de Porres, Santa Dulce de los Pobres, San Juan Diego y muchos más.</p></div>
+<section class="band" style="background:var(--noche2)"><div class="in"><div class="cab"><h2>Los santos de nuestra tierra también están</h2><p>San Óscar Romero, San José Gregorio Hernández, San Martín de Porres, Santa Dulce de los Pobres, San Juan Diego y muchos más.</p></div>
 <dl class="nums"><div><dt>+2,120</dt><dd>santos, beatos y advocaciones</dd></div><div><dt>340</dt><dd>de América Latina, aproximadamente</dd></div><div><dt>147</dt><dd>guiones listos con su fuente</dd></div><div><dt>1080×1920</dt><dd>video vertical en alta definición</dd></div></dl>
 <div class="fila"><img src="media/juan-diego.jpg" width="600" height="1067" loading="lazy" alt="San Juan Diego"><img src="media/martin.jpg" width="600" height="1067" loading="lazy" alt="San Martín de Porres"><img src="media/dulce.jpg" width="600" height="1067" loading="lazy" alt="Santa Dulce de los Pobres"><img src="media/rita.jpg" width="600" height="1067" loading="lazy" alt="Santa Rita de Casia"><img src="media/antonio.jpg" width="600" height="1067" loading="lazy" alt="San Antonio de Padua"><img src="media/fiesta.jpg" width="600" height="1067" loading="lazy" alt="Familia en una fiesta de pueblo"></div>
 </div></section>
 
 <style>
-.pl{background:var(--rojo);color:#fff}.pl .cab p{color:#ffe3e0}
-.lista{display:grid;border-top:2px solid #ffffff55}.lista>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr) minmax(0,1.5fr) auto;gap:8px 24px;align-items:center;padding:16px 0;border-bottom:2px solid #ffffff55}
-.lista strong{font-size:22px;line-height:1.2}.lista span{font:400 clamp(32px,4vw,44px)/1 Caprasimo,Georgia,serif;color:var(--sol)}.lista small{font-size:16px;color:#ffe3e0}
-.nota{margin-top:22px}
+.pl .cab p{color:#e9e3f4}
+.lista{display:grid;border-top:2px solid var(--borde)}.lista>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr) minmax(0,1.5fr) auto;gap:8px 24px;align-items:center;padding:16px 0;border-bottom:2px solid var(--borde)}
+.lista strong{font-size:22px;line-height:1.2}.lista span{font:400 clamp(32px,4vw,44px)/1 Caprasimo,Georgia,serif;color:var(--oro)}.lista small{font-size:16px;color:var(--suave)}
+.nota{margin-top:22px;color:var(--suave)}
 @media(max-width:700px){.lista>div{grid-template-columns:minmax(0,1fr) auto}.lista small{grid-column:1}.lista .b{grid-column:2;padding:10px 18px}.lista span{justify-self:end}}
 </style>
 <section class="band pl" id="planes"><div class="in"><div class="cab"><h2>Un solo pago, sin cobros cada mes</h2><p>Todos los planes traen el programa completo y sin marca de agua. Solo cambia cuánto tiempo dura la clave. Al vencer no se le cobra nada: usted decide si compra otra.</p></div>
 <div class="lista" id="lista">
-<div><strong>6 meses</strong><span>$29</span><small>Para empezar su canal</small><a class="b" data-plan="6m" href="https://wa.me/50763105268?text=Hola%2C%20quiero%20comprar%20FolderVerse%204%2C%20plan%20de%206%20meses%20(%2429)">Comprar</a></div>
-<div><strong>1 año</strong><span>$49</span><small>Sale a $4.08 al mes</small><a class="b" data-plan="1a" href="https://wa.me/50763105268?text=Hola%2C%20quiero%20comprar%20FolderVerse%204%2C%20plan%20de%201%20a%C3%B1o%20(%2449)">Comprar</a></div>
-<div><strong>2 años</strong><span>$79</span><small>Sale a $3.29 al mes</small><a class="b" data-plan="2a" href="https://wa.me/50763105268?text=Hola%2C%20quiero%20comprar%20FolderVerse%204%2C%20plan%20de%202%20a%C3%B1os%20(%2479)">Comprar</a></div>
-<div><strong>5 años</strong><span>$129</span><small>Sale a $2.15 al mes</small><a class="b" data-plan="5a" href="https://wa.me/50763105268?text=Hola%2C%20quiero%20comprar%20FolderVerse%204%2C%20plan%20de%205%20a%C3%B1os%20(%24129)">Comprar</a></div>
-<div><strong>Para siempre</strong><span>$179</span><small>La clave no vence</small><a class="b" data-plan="siempre" href="https://wa.me/50763105268?text=Hola%2C%20quiero%20comprar%20FolderVerse%204%2C%20plan%20para%20siempre%20(%24179)">Comprar</a></div>
-</div><p class="nota" id="pago">Precios en dólares. La compra se hace por WhatsApp: le decimos cómo pagar y le enviamos su clave. Cada clave sirve para una computadora.</p></div></section>
+<div><strong>6 meses</strong><span>$29</span><small>Para empezar su canal</small><a class="b" data-plan="6m" href="#">Comprar</a></div>
+<div><strong>1 año</strong><span>$49</span><small>Sale a $4.08 al mes</small><a class="b" data-plan="1a" href="#">Comprar</a></div>
+<div><strong>2 años</strong><span>$79</span><small>Sale a $3.29 al mes</small><a class="b" data-plan="2a" href="#">Comprar</a></div>
+<div><strong>5 años</strong><span>$129</span><small>Sale a $2.15 al mes</small><a class="b" data-plan="5a" href="#">Comprar</a></div>
+<div><strong>Para siempre</strong><span>$179</span><small>La clave no vence</small><a class="b" data-plan="siempre" href="#">Comprar</a></div>
+</div><p class="nota" id="pago">Precios en dólares. Pague con PayPal o con tarjeta de crédito o débito. Su clave sale en la pantalla al terminar el pago. Cada clave sirve para una computadora.</p></div></section>
 
 <style>
-.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 56px}.dos ul{margin:14px 0 0;padding:0;list-style:none}.dos li{padding:12px 0;border-top:1px solid var(--raya)}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 56px}.dos ul{margin:14px 0 0;padding:0;list-style:none}.dos li{padding:12px 0;border-top:1px solid var(--borde)}.dos b{color:var(--oro2)}
 @media(max-width:760px){.dos{grid-template-columns:minmax(0,1fr);gap:40px}}
-details{border-top:1px solid var(--raya)}details:last-child{border-bottom:1px solid var(--raya)}summary{cursor:pointer;font-weight:800;font-size:18px;padding:16px 0;min-height:44px}details p{padding:0 0 18px;color:var(--suave)}
+details{border-top:1px solid var(--borde)}details:last-child{border-bottom:1px solid var(--borde)}summary{cursor:pointer;font-weight:800;font-size:18px;padding:16px 0;min-height:44px}details p{padding:0 0 18px;color:var(--suave)}
 .preg{margin-top:22px}
 </style>
-<section class="band"><div class="in dos">
-<div><h2>Lo que no le cuesta nada más</h2><ul><li>Las escenas animadas, la música y los efectos de sonido.</li><li>Los 147 guiones listos.</li><li>La voz gratis de prueba de su computadora.</li></ul></div>
+<section class="band" style="background:var(--noche2)"><div class="in dos">
+<div><h2>Lo que no le cuesta nada más</h2><ul><li>Las escenas animadas, la música y los efectos de sonido.</li><li>Los 147 guiones listos.</li><li>La voz de prueba de su computadora, para empezar.</li></ul></div>
 <div><h2>Lo que se paga aparte, si lo quiere</h2><ul><li><b>Voz profesional:</b> usted abre su cuenta en ElevenLabs y les paga a ellos según lo que use.</li><li><b>Imágenes hechas con IA:</b> opcionales, con su cuenta de OpenAI.</li><li><b>Guion escrito dentro del programa:</b> opcional, con su cuenta de Claude u OpenAI.</li></ul></div>
 </div></section>
 
-<section class="band" id="preguntas" style="padding-top:0"><div class="in"><h2>Preguntas frecuentes</h2><div class="preg">
-<details open><summary>¿Cómo lo pruebo gratis?</summary><p>Escríbanos por WhatsApp y le enviamos el programa. Funciona completo, pero los videos salen con la marca «versión de prueba». Si le gusta, compra una clave y la marca desaparece en sus videos nuevos.</p></details>
+<section class="band" id="preguntas"><div class="in"><h2>Preguntas frecuentes</h2><div class="preg">
+<details open><summary>¿Puedo ver cómo quedan los videos antes de comprar?</summary><p>Sí. Mire los videos de muestra más arriba: están hechos con FolderVerse 4, sin editar. Si tiene dudas, escríbanos por WhatsApp con el botón de arriba.</p></details>
 <details><summary>¿Qué computadora necesito?</summary><p>Una Mac con macOS 11 o más nuevo, o Windows 10 u 11 de 64 bits. Necesita internet la primera vez y para usar la voz profesional. No funciona en teléfonos ni tabletas.</p></details>
+<details><summary>¿Cómo lo recibo cuando compro?</summary><p>Al pagar, en la misma pantalla le sale su clave y el botón para descargar el programa. Lo abre, entra en Ajustes → Licencia, pega la clave y pulsa Activar.</p></details>
 <details><summary>¿Por qué sale un aviso la primera vez que lo abro?</summary><p>Porque el programa todavía no está registrado con Apple ni con Microsoft. En Mac se permite en Ajustes del Sistema, Privacidad y seguridad, «Abrir igualmente». En Windows: «Más información» y «Ejecutar de todas formas». La guía que viene con el programa lo explica paso a paso.</p></details>
 <details><summary>¿Necesito saber editar videos?</summary><p>No. Usted escoge el santo, revisa el guion y pulsa crear.</p></details>
 <details><summary>¿Las imágenes son fotos reales de los santos?</summary><p>No. Son dibujos animados que hace el programa. Si usted tiene una foto o estampa con permiso de uso, puede agregarla.</p></details>
-<details><summary>¿Cuándo empieza a contar el tiempo de mi clave?</summary><p id="tiempo">El tiempo se lo confirmamos al enviarle la clave. Su clave muestra la fecha en que vence dentro de Ajustes.</p></details>
+<details><summary>¿Cuándo empieza a contar el tiempo de mi clave?</summary><p>El tiempo empieza el día que activa la clave, no el día que la compra. Su clave muestra la fecha en que vence dentro de Ajustes.</p></details>
 </div></div></section>
 
 <style>
-footer{background:var(--mar);color:#fff}.pie{display:flex;flex-wrap:wrap;gap:22px 48px;align-items:end;justify-content:space-between}.pie h2{margin-bottom:10px}.pie small{display:block;font-size:15px;margin-top:26px;width:100%}.pie a:not(.b){display:inline-block;padding:6px 0}
+footer{background:var(--noche)}.pie{display:flex;flex-wrap:wrap;gap:22px 48px;align-items:center;justify-content:space-between;border-top:1px solid var(--borde);padding-top:40px}.pie h2{margin-bottom:10px}.pie small{display:block;font-size:15px;margin-top:26px;width:100%;color:var(--suave)}.pie a:not(.b):not(.wa){color:var(--oro2)}.pie .lado{display:flex;align-items:center;gap:16px}
 </style>
-<footer class="band"><div class="in pie"><div><h2>¿Tiene dudas? Escríbanos</h2><p>WhatsApp +507 6310-5268<br>Correo: <a href="mailto:versefolder@gmail.com">versefolder@gmail.com</a></p></div>
-<a class="b" href="https://wa.me/50763105268?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20FolderVerse%204">Abrir WhatsApp</a>
+<footer class="band"><div class="in pie"><div><h2>¿Tiene dudas? Escríbanos</h2><p>Correo: <a href="mailto:versefolder@gmail.com">versefolder@gmail.com</a></p></div>
+<div class="lado"><a class="wa" href="https://wa.me/50763105268?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20FolderVerse%204" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.521 5.26l-.999 3.648 3.967-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a></div>
 <small>FolderVerse 4, hecho en Panamá. ¿Busca la versión anterior? <a href="folderverse3/">FolderVerse 3 está aquí</a>.</small></div></footer>
 
 <script>
 {
-// Cuando la tienda esté lista, se pone aquí su dirección y los botones cambian solos.
-const TIENDA='', DESCARGA='';
-if(TIENDA){document.querySelectorAll('[data-plan]').forEach(a=>a.href=TIENDA+'/comprar?plan='+a.dataset.plan);
-pago.textContent='Precios en dólares. Pague con PayPal o con tarjeta. Su clave sale en la pantalla al terminar el pago. Cada clave sirve para una computadora.';
-tiempo.textContent='El tiempo empieza a contar el día que activa la clave, no el día que la compra.'}
-if(DESCARGA)document.querySelectorAll('.prueba').forEach(a=>a.href=DESCARGA);
-// Un solo video suena a la vez
+const TIENDA='https://folderverse.versefolder.workers.dev';
+document.querySelectorAll('[data-plan]').forEach(a=>a.href=TIENDA+'/comprar?plan='+a.dataset.plan);
 const v=[...document.querySelectorAll('video')];v.forEach(x=>x.addEventListener('play',()=>v.forEach(y=>y!==x&&y.pause())));
 }
 </script>
