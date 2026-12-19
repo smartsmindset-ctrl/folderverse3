@@ -145,6 +145,16 @@ details{border-top:1px solid var(--borde)}details:last-child{border-bottom:1px s
 <div><h2>Lo que se paga aparte, si lo quiere</h2><ul><li><b>Voz profesional:</b> usted abre su cuenta en ElevenLabs y les paga a ellos según lo que use.</li><li><b>Imágenes hechas con IA:</b> opcionales, con su cuenta de OpenAI.</li><li><b>Guion escrito dentro del programa:</b> opcional, con su cuenta de Claude u OpenAI.</li></ul></div>
 </div></section>
 
+<style>
+.dl{display:flex;gap:12px;max-width:580px;margin:24px auto 0;flex-wrap:wrap;justify-content:center}
+.dl input{flex:1;min-width:250px;background:#0f0b26;border:1px solid var(--borde);border-radius:12px;padding:14px 16px;color:var(--crema);font-size:17px;text-align:center;letter-spacing:1px}
+.dl input:focus{outline:none;border-color:var(--oro)}
+#dlMsg{margin-top:14px;min-height:20px}
+</style>
+<section class="band cen" id="actualizar"><div class="in"><h2>¿Ya compraste? Descarga la última versión</h2><p>Pega tu clave y baja siempre la versión más reciente, gratis. Tu clave sigue sirviendo.</p>
+<div class="dl"><input id="claveDL" placeholder="FV4-XXXXX-XXXXX-XXXXX" autocomplete="off" spellcheck="false"><button class="b" id="btnDL">Descargar</button></div>
+<p class="nota" id="dlMsg"></p></div></section>
+
 <section class="band" id="preguntas"><div class="in"><h2>Preguntas frecuentes</h2><div class="preg">
 <details open><summary>¿Puedo ver cómo quedan los videos antes de comprar?</summary><p>Sí. Mire los videos de muestra más arriba: están hechos con FolderVerse 4, sin editar. Si tiene dudas, escríbanos por WhatsApp con el botón de arriba.</p></details>
 <details><summary>¿Qué computadora necesito?</summary><p>Una Mac con macOS 11 o más nuevo, o Windows 10 u 11 de 64 bits. Necesita internet la primera vez y para usar la voz profesional. No funciona en teléfonos ni tabletas.</p></details>
@@ -154,6 +164,8 @@ details{border-top:1px solid var(--borde)}details:last-child{border-bottom:1px s
 <details><summary>¿Las imágenes son fotos reales de los santos?</summary><p>No. Son dibujos animados que hace el programa. Si usted tiene una foto o estampa con permiso de uso, puede agregarla.</p></details>
 <details><summary>¿Cuándo empieza a contar el tiempo de mi clave?</summary><p>El tiempo empieza el día que activa la clave, no el día que la compra. Su clave muestra la fecha en que vence dentro de Ajustes.</p></details>
 <details><summary>¿Cómo renuevo cuando se me vence?</summary><p>Cuando se acabe el tiempo, vuelva a esta página y compre el plan que quiera, el mismo u otro. Recibe una clave nueva, la pega en el programa en Ajustes → Licencia y pulsa Activar: el tiempo empieza otra vez. No hay cobros automáticos; usted decide cuándo renovar, y puede hacerlo en la misma computadora sin problema.</p></details>
+<details><summary>Si compré «Para siempre», ¿cómo recibo las versiones nuevas?</summary><p>Su clave nunca vence y sirve en todas las versiones nuevas de FolderVerse 4. Cuando salga una mejora, vuelve aquí, pega su clave en «¿Ya compraste?» y descarga la última versión gratis. La reinstala en su computadora y su misma clave sigue funcionando.</p></details>
+<details><summary>¿Las actualizaciones tienen costo?</summary><p>No. Las mejoras de FolderVerse 4 son gratis para quien ya tiene su clave. Si algún día sale una versión mayor nueva, podría venderse aparte.</p></details>
 </div></div></section>
 
 <section class="band cen" style="background:radial-gradient(760px 320px at 50% -10%,#3a2d6b66,transparent 70%),var(--noche2)"><div class="in"><h2>Empiece hoy su canal de fe</h2><p>Un solo pago, sin mensualidades. Usted escribe el tema y el programa hace todo lo demás: escenas, voz, música y subtítulos.</p><div style="margin-top:24px"><a class="b" href="#planes">Ver los planes y empezar</a></div></div></section>
@@ -170,6 +182,7 @@ footer{background:var(--noche)}.pie{display:flex;flex-wrap:wrap;gap:22px 48px;al
 const TIENDA='https://folderverse.versefolder.workers.dev';
 document.querySelectorAll('[data-plan]').forEach(a=>a.href=TIENDA+'/comprar?plan='+a.dataset.plan);
 const v=[...document.querySelectorAll('video')];v.forEach(x=>x.addEventListener('play',()=>v.forEach(y=>y!==x&&y.pause())));
+const btnDL=document.getElementById('btnDL');if(btnDL)btnDL.addEventListener('click',()=>{const k=document.getElementById('claveDL').value.trim();const m=document.getElementById('dlMsg');if(!k){m.textContent='Escribe tu clave primero.';return;}m.textContent='Abriendo tu descarga…';window.location.href=TIENDA+'/descargar?clave='+encodeURIComponent(k);});
 }
 </script>
 </body></html>
